@@ -56,9 +56,9 @@ class FMGenerator(nn.Module):
         a, prev_a = batch["a_now"], batch["a_prev"]
         m_ref = batch["m_ref"]
         
-        gaze, prev_gaze = batch["gaze"], batch["gaze_prev"]
-        pose, prev_pose = batch["pose"], batch["pose_prev"]
-        cam, prev_cam = batch["cam"], batch["cam_prev"]
+        gaze, prev_gaze = batch["gaze_now"], batch["gaze_prev"]
+        pose, prev_pose = batch["pose_now"], batch["pose_prev"]
+        cam, prev_cam = batch["cam_now"], batch["cam_prev"]
 
         bs = x.size(0)
 
