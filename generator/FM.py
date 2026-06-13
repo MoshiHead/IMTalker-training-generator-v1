@@ -77,7 +77,7 @@ class FMGenerator(nn.Module):
         prev_cam = self.cam_projection(prev_cam)
 
         pred = self.fmt(
-            t, x.squeeze(), a, prev_x, prev_a, m_ref,
+            t, x, a, prev_x, prev_a, m_ref,
             gaze=gaze, prev_gaze=prev_gaze,
             pose=pose, prev_pose=prev_pose,
             cam=cam, prev_cam=prev_cam
